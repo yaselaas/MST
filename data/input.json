@@ -1,0 +1,123 @@
+{
+  "graphs": [
+    {
+      "name": "Small Graph - 4 vertices",
+      "vertices": 4,
+      "edges": [
+        {"source": 0, "destination": 1, "weight": 1},
+        {"source": 0, "destination": 2, "weight": 3},
+        {"source": 1, "destination": 2, "weight": 2},
+        {"source": 1, "destination": 3, "weight": 4},
+        {"source": 2, "destination": 3, "weight": 5}
+      ]
+    },
+    {
+      "name": "Small Graph - 6 vertices", 
+      "vertices": 6,
+      "edges": [
+        {"source": 0, "destination": 1, "weight": 4},
+        {"source": 0, "destination": 2, "weight": 1},
+        {"source": 1, "destination": 2, "weight": 2},
+        {"source": 1, "destination": 3, "weight": 5},
+        {"source": 2, "destination": 3, "weight": 8},
+        {"source": 2, "destination": 4, "weight": 10},
+        {"source": 3, "destination": 4, "weight": 2},
+        {"source": 3, "destination": 5, "weight": 6},
+        {"source": 4, "destination": 5, "weight": 3}
+      ]
+    },
+    {
+      "name": "Medium Graph - 10 vertices",
+      "vertices": 10,
+      "edges": [
+        {"source": 0, "destination": 1, "weight": 2},
+        {"source": 0, "destination": 2, "weight": 3},
+        {"source": 1, "destination": 3, "weight": 1},
+        {"source": 1, "destination": 4, "weight": 4},
+        {"source": 2, "destination": 3, "weight": 5},
+        {"source": 2, "destination": 5, "weight": 2},
+        {"source": 3, "destination": 4, "weight": 3},
+        {"source": 3, "destination": 6, "weight": 6},
+        {"source": 4, "destination": 7, "weight": 4},
+        {"source": 5, "destination": 6, "weight": 1},
+        {"source": 5, "destination": 7, "weight": 3},
+        {"source": 6, "destination": 8, "weight": 2},
+        {"source": 6, "destination": 9, "weight": 5},
+        {"source": 7, "destination": 8, "weight": 4},
+        {"source": 7, "destination": 9, "weight": 3},
+        {"source": 8, "destination": 9, "weight": 1}
+      ]
+    },
+    {
+      "name": "Medium Dense Graph - 12 vertices",
+      "vertices": 12,
+      "edges": [
+        {"source": 0, "destination": 1, "weight": 2}, {"source": 0, "destination": 2, "weight": 3},
+        {"source": 0, "destination": 3, "weight": 1}, {"source": 1, "destination": 2, "weight": 4},
+        {"source": 1, "destination": 4, "weight": 2}, {"source": 2, "destination": 5, "weight": 3},
+        {"source": 3, "destination": 4, "weight": 5}, {"source": 3, "destination": 6, "weight": 2},
+        {"source": 4, "destination": 5, "weight": 1}, {"source": 4, "destination": 7, "weight": 4},
+        {"source": 5, "destination": 8, "weight": 3}, {"source": 6, "destination": 7, "weight": 2},
+        {"source": 6, "destination": 9, "weight": 6}, {"source": 7, "destination": 8, "weight": 1},
+        {"source": 7, "destination": 10, "weight": 3}, {"source": 8, "destination": 11, "weight": 4},
+        {"source": 9, "destination": 10, "weight": 2}, {"source": 9, "destination": 11, "weight": 5},
+        {"source": 10, "destination": 11, "weight": 1}
+      ]
+    },
+    {
+      "name": "Large Graph - 20 vertices",
+      "vertices": 20,
+      "edges": [
+        {"source": 0, "destination": 1, "weight": 2}, {"source": 0, "destination": 5, "weight": 3},
+        {"source": 1, "destination": 2, "weight": 4}, {"source": 1, "destination": 6, "weight": 1},
+        {"source": 2, "destination": 3, "weight": 2}, {"source": 2, "destination": 7, "weight": 5},
+        {"source": 3, "destination": 4, "weight": 3}, {"source": 3, "destination": 8, "weight": 2},
+        {"source": 4, "destination": 9, "weight": 4}, {"source": 5, "destination": 6, "weight": 1},
+        {"source": 5, "destination": 10, "weight": 3}, {"source": 6, "destination": 7, "weight": 2},
+        {"source": 6, "destination": 11, "weight": 4}, {"source": 7, "destination": 8, "weight": 1},
+        {"source": 7, "destination": 12, "weight": 5}, {"source": 8, "destination": 9, "weight": 3},
+        {"source": 8, "destination": 13, "weight": 2}, {"source": 9, "destination": 14, "weight": 4},
+        {"source": 10, "destination": 11, "weight": 2}, {"source": 10, "destination": 15, "weight": 1},
+        {"source": 11, "destination": 12, "weight": 3}, {"source": 11, "destination": 16, "weight": 4},
+        {"source": 12, "destination": 13, "weight": 2}, {"source": 12, "destination": 17, "weight": 1},
+        {"source": 13, "destination": 14, "weight": 5}, {"source": 13, "destination": 18, "weight": 3},
+        {"source": 14, "destination": 19, "weight": 2}, {"source": 15, "destination": 16, "weight": 4},
+        {"source": 15, "destination": 17, "weight": 1}, {"source": 16, "destination": 17, "weight": 3},
+        {"source": 16, "destination": 18, "weight": 2}, {"source": 17, "destination": 18, "weight": 4},
+        {"source": 18, "destination": 19, "weight": 1}
+      ]
+    },
+    {
+      "name": "Large Dense Graph - 15 vertices",
+      "vertices": 15,
+      "edges": [
+        {"source": 0, "destination": 1, "weight": 2}, {"source": 0, "destination": 2, "weight": 3},
+        {"source": 0, "destination": 3, "weight": 1}, {"source": 0, "destination": 4, "weight": 4},
+        {"source": 1, "destination": 2, "weight": 5}, {"source": 1, "destination": 3, "weight": 2},
+        {"source": 1, "destination": 5, "weight": 3}, {"source": 2, "destination": 4, "weight": 4},
+        {"source": 2, "destination": 6, "weight": 1}, {"source": 3, "destination": 5, "weight": 6},
+        {"source": 3, "destination": 7, "weight": 2}, {"source": 4, "destination": 6, "weight": 3},
+        {"source": 4, "destination": 8, "weight": 1}, {"source": 5, "destination": 7, "weight": 4},
+        {"source": 5, "destination": 9, "weight": 2}, {"source": 6, "destination": 8, "weight": 5},
+        {"source": 6, "destination": 10, "weight": 3}, {"source": 7, "destination": 9, "weight": 1},
+        {"source": 7, "destination": 11, "weight": 4}, {"source": 8, "destination": 10, "weight": 2},
+        {"source": 8, "destination": 12, "weight": 3}, {"source": 9, "destination": 11, "weight": 5},
+        {"source": 9, "destination": 13, "weight": 1}, {"source": 10, "destination": 12, "weight": 4},
+        {"source": 10, "destination": 14, "weight": 2}, {"source": 11, "destination": 13, "weight": 3},
+        {"source": 12, "destination": 14, "weight": 1}, {"source": 13, "destination": 14, "weight": 2}
+      ]
+    },
+    {
+      "name": "Disconnected Graph - 8 vertices",
+      "vertices": 8,
+      "edges": [
+        {"source": 0, "destination": 1, "weight": 2},
+        {"source": 0, "destination": 2, "weight": 3},
+        {"source": 1, "destination": 2, "weight": 1},
+        {"source": 3, "destination": 4, "weight": 4},
+        {"source": 3, "destination": 5, "weight": 2},
+        {"source": 6, "destination": 7, "weight": 3}
+      ]
+    }
+  ]
+}

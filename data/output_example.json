@@ -1,0 +1,41 @@
+{
+  "results": [
+    {
+      "graphName": "Small Graph - 4 vertices",
+      "vertices": 4,
+      "edges": 5,
+      "prim": {
+        "mstEdges": [
+          {"source": 0, "destination": 1, "weight": 1},
+          {"source": 1, "destination": 2, "weight": 2},
+          {"source": 1, "destination": 3, "weight": 4}
+        ],
+        "totalCost": 7,
+        "operations": 15,
+        "executionTime": 1
+      },
+      "kruskal": {
+        "mstEdges": [
+          {"source": 0, "destination": 1, "weight": 1},
+          {"source": 1, "destination": 2, "weight": 2},
+          {"source": 1, "destination": 3, "weight": 4}
+        ],
+        "totalCost": 7,
+        "operations": 12,
+        "executionTime": 0
+      },
+      "comparison": {
+        "sameCost": true,
+        "primFasterBy": -1,
+        "kruskalFewerOperationsBy": 3
+      }
+    }
+  ],
+  "summary": {
+    "totalGraphs": 7,
+    "successfulGraphs": 6,
+    "failedGraphs": 1,
+    "averagePrimTime": 15,
+    "averageKruskalTime": 12
+  }
+}
